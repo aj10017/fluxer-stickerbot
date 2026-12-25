@@ -3,11 +3,17 @@ A basic fluxerjs bot for uploading and managing sticker packs
 
 ## Dependencies
 Nodejs v22.23.3 or up
+
 pnpm 12.25.1 or up
+
 npm 10.9.9 or up
+
 fluxerjs
+
 express
+
 uid
+
 ws
 
 ## Installation
