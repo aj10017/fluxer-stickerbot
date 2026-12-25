@@ -43,7 +43,8 @@ Create a new role in the guild for the bot, and give it permission to create and
 ### Adding sticker packs
 create a custom sticker pack, or export one from a popular chat app (such as telegram). Place the folder of sticker under the ``./stickers/`` folder.
 Fluxer has a file size limit of 512kb per image, so resize or compress if needed.
-*Ensure each file follows the format of ``filename-ID``, for example ``example-001.png``. Files that do not follow this format will not be parsed.
+
+**Ensure each file follows the format of ``filename-ID``, for example ``example-001.png``. Files that do not follow this format will not be parsed.**
 
 ### Using the web ui to rename stickers prior to uploading to the guild
 Stickers are by default uploaded and named with their file name. If you would like to set a custom name, you can use the web ui located at port 8080 of the server running the bot.
