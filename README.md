@@ -46,7 +46,7 @@ Fluxer has a file size limit of 512kb per image, so resize or compress if needed
 
 ### Using the web ui to rename stickers prior to uploading to the guild
 Stickers are by default uploaded and named with their file name. If you would like to set a custom name, you can use the web ui located at port 8080 of the server running the bot.
-If you are running the bot on your own server, this is located at ``http://localhost:8080``
+If you are running the bot on your local machine, this is located at ``http://localhost:8080``
 
 First, set a secure key under ``const authkey = "";`` in app.js
 
