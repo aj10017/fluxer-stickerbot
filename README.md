@@ -35,13 +35,13 @@ pm2 start app.js
 Create a new bot in the fluxer client and retrieve the bot token. Set it under ``const FLUXER_BOT_TOKEN=""`` in app.js.
 
 ### Start the bot
-Start the bot using one of the two listed methods from above, and invite it to your server by generating a OAuth2 url in the fluxer bot settings. The bot should have guild scope selected.
+Start the bot using one of the two listed methods from above, and invite it to your server by generating a OAuth2 URL in the fluxer bot settings. The bot should have guild scope selected.
 
 ### Assigning permissions to the bot
 Create a new role in the guild for the bot, and give it permission to create and manage emojis & stickers.
 
 ### Adding sticker packs
-create a custom sticker pack, or export one from a popular chat app (such as telegram). Place the folder of sticker under the ``./stickers/`` folder.
+create a custom sticker pack, or export one from a popular chat app (such as telegram). Place the folder of stickers under the ``./stickers/`` folder.
 Fluxer has a file size limit of 512kb per image, so resize or compress if needed.
 
 **Ensure each file follows the format of ``filename-ID``, for example ``example-001.png``. Files that do not follow this format will not be parsed.**
@@ -63,10 +63,10 @@ Use ``!list`` to list the available sticker packs.
 Use ``!sync <sticker pack>`` to upload a specific sticker pack, or ``!sync`` to upload all sticker packs.
 the ``!sync`` command will also update metadata on existing stickers rather than uploading duplicates if they already exist on the guild.
 
-Use ``!wipe`` to delete ALL stickers from the guild. This will delete ALL stickers!, including those NOT in sticker packs managed by this application.
+Use ``!wipe`` to delete ALL stickers from the guild. This will delete ALL stickers! including those NOT in sticker packs managed by this application.
 
 ## Reporting bugs
-Please include crash logs in your issue.
+Please include crash logs and steps to reproduce in your issue.
 
 ## Contributing
 Please do NOT submit LLM generated or assisted PR's. Feel free to fork this instead. I'm not a seasoned developer so I may or may not accept your PR depending on my ability to review it.
