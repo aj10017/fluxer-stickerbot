@@ -188,7 +188,7 @@ pages.editPack = function(pack){
 pages.editSubmit = function(pack){
 		var map = {}
 		//console.log("writing map");
-		for (var i in store[pack].editing){
+		for (var i in store.editing[pack]){
 			var ii = Number(i)+1;
 			var e = document.getElementById(store.editing[pack][i]);
 			//console.log(ii);
